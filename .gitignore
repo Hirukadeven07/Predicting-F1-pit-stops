@@ -1,0 +1,41 @@
+# Datasets
+Data/
+
+# CatBoost training artifacts
+catboost_info/
+
+# Separate unrelated project
+ml-intern/
+
+# Intermediate outputs (predictions, submissions, model binaries)
+outputs/predictions/
+outputs/submissions/
+outputs/models/
+
+# Executed notebooks (contain large embedded outputs)
+notebooks/*_executed.ipynb
+
+# Claude Code local config
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+.env
+.venv
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
